@@ -71,8 +71,5 @@ Software Design and User Interface Development
 
 ---
 
-👨‍💻 Author
-Muskan
-CodeAlpha Java Programming Internship – Task 4: Hotel Reservation System
 
 ⭐ If you found this project helpful, consider giving this repository a star!
